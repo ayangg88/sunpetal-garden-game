@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpetal Garden — plant, water, harvest</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #2b3a2e; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #2b3a2e; }
+  canvas { display: block; width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16));
+    box-shadow: 0 0 60px rgba(0,0,0,.55); cursor: crosshair; image-rendering: auto; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="Sunpetal Garden: plant seeds in the beds, water them with the watering can, harvest ripe crops and sell them across the seasons"></canvas></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./game.js"></script>
+</body>
+</html>
